@@ -72,6 +72,7 @@ For implementation details, see the following files:
 
 - [`BUILD.bazel`](../BUILD.bazel): bundled targets.
 - [`MODULE.bazel`](../MODULE.bazel): module dependencies and pinned CLI installer.
+- [`versions.bzl`](../versions.bzl): bundled QNX SDP version list.
 - [`rules/qnx_sdp.bzl`](../rules/qnx_sdp.bzl): SDP rule and patchset selection.
 - [`rules/qnx_softwarecentercli.bzl`](../rules/qnx_softwarecentercli.bzl):
   installer repository rule.
@@ -79,3 +80,7 @@ For implementation details, see the following files:
   installation wrapper.
 - [`tools/qnx_credential_helper.py`](../tools/qnx_credential_helper.py):
   Bazel download credential helper.
+- [`tools/sdp_copy.sh`](../tools/sdp_copy.sh): helper script used by
+  `//:copy_qnx_sdp_805` and `//:copy_qnx_sdp_806` to copy SDP outputs.
+- [`tools/sdp_copy_test.sh`](../tools/sdp_copy_test.sh): unit tests for
+  `tools/sdp_copy.sh`.
